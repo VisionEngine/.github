@@ -62,9 +62,11 @@ This project is being actively developed, but some times are busier than others.
 
 ### Loadable Builtins
 
+ - [compline](https://github.com/Vision940/compline) -- Provide inline command-line completion.
+
  - [cparr](https://github.com/Vision940/cparr) -- Quickly copy indexed arrays.
 
- - [compline](https://github.com/Vision940/compline) -- Provide inline command-line completion.
+ - [printa](https://github.com/Vision940/printa) -- Quickly de-duplicate ANSI and print indexed array frames.
 
 ### Bash Functions
 
