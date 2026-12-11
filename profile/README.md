@@ -76,6 +76,8 @@ This project is being actively developed, but some times are busier than others.
 
  - [bash-compat](https://github.com/Vision940/bash-compat) -- Cross-version bash compatibility testing.
 
+ - [zig-loadables-ci](https://github.com/Vision940/zig-loadables-ci) -- GitHub/Forgejo CI workflows to build/test/release the bash loadable builtins above.
+
 ---
 
 Developed and maintained by [Daniel Tucker](https://github.com/Vision940).
